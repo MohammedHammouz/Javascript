@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h2 id ="koko">Press Start</h2>
+    
+    
+    <button onclick="startCountDown()">Start</button>
+    <script>
+        function startCountDown(){
+         
+            let Koko=document.getElementById("koko");
+            Koko.textContent="Starting Soon...";
+            setTimeout(() => {
+                let count=0;
+              
+                let time=setInterval(()=>{
+                    count++;
+                    Koko.textContent="Running..."+count;
+                    if(count===5){
+                        clearInterval(time);
+                        Status.textContent = "Process complete!";
+                    }
+                },1000)
+                
+            }, 1000);
+                
+        }
+    </script>
+</body>
+</html>

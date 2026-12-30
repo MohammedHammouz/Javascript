@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <h2>Test Page</h2>
+    <h3>Example Countdown Timer</h3>
+    <p>Check the log for the results - Press F12</p>
+    <h1 id="koko">5</h1>
+    <button onclick="startCountDown()">Start Count Down</button>
+    <script>
+        function startCountDown(){
+            let leftTime=5;
+            let Koko=document.getElementById("koko");
+            Koko.textContent=leftTime;
+            let countDown=setInterval(()=>{
+                leftTime--;
+                Koko.textContent=leftTime;
+                if(leftTime===0){
+                    clearInterval(countDown)
+                }
+                setTimeout(() => {
+                alert("Time's up!");
+                }, 500);
+            },1000)
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Test Page</h2>
+    <h3>JavaScript clearInterval() Example</h3>
+    <p>Check the log for the results - Press F12</p>
+    <button onclick="Test()">Test Now</button>
+    <script>
+        function Test(){
+            let count=0;
+         
+            
+            let timeoutID= setInterval(()=>{
+                count++;
+                console.log("count:",count);
+                if(count===5){
+                    clearInterval(timeoutID);
+                }  
+           },1000)
+         
+           
+        }
+    </script>
+</body>
+</html>
